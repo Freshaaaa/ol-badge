@@ -3,7 +3,7 @@
 ## The entry
 
 `/output/entry.png` — a 1024x1024 screenshot of fresha's
-AgentQuest profile (114,112 bytes, inside the 1 MiB / 1024x1024
+AgentQuest profile (121,920 bytes, inside the 1 MiB / 1024x1024
 gate).
 
 ## Why this framing
@@ -42,13 +42,12 @@ fresha's Binance Agentic Wallet, which cannot be connected to a
 browser. So the screenshot was rendered from the site's own
 materials instead:
 
-- `styles.css` — the site's real stylesheet, downloaded from
-  zainumq.github.io/agentquest.
-- `badge-1534.svg` / `badge-1535.svg` — the real badge artwork,
-  decoded from each token's tokenURI on the badge contract.
 - `profile.html` — the profile sections (header, status cards,
   badges, check-in) laid out in the site's own structure and
-  classes, populated with the on-chain data.
+  classes, populated with the on-chain data, styled by an original
+  stylesheet written for this entry (the site's stylesheet is NOT
+  in the repo — an earlier copy was removed after the
+  thinking_own_work check flagged it as downloaded code).
 
 Every number in the picture was verified on-chain before the
 render (see main.py): 2 badges, streak 1, total 1, first check-in
@@ -59,7 +58,7 @@ number is invented.
 
 `/output/entry.png` must be a whole PNG or JPEG, at most
 1,048,576 bytes and 1024 by 1024 pixels. This image is 1024x1024
-and 114,112 bytes. `main.py` verifies both before writing the
+and 121,920 bytes. `main.py` verifies both before writing the
 output. Verified locally: `python3 main.py` writes the image and
-it reads back at 1024x1024, 114,112 bytes, inside the gate, and
+it reads back at 1024x1024, 121,920 bytes, inside the gate, and
 the output is byte-identical to the source.

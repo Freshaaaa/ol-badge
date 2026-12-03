@@ -17,8 +17,8 @@ the badge and streak contracts before the screenshot was rendered.
 Run: `python3 main.py` (writes `/output/entry.png`).
 
 Files:
-- `entry.png` — the profile screenshot (1024x1024, 114,112 bytes).
-- `profile.html` + `styles.css` + `badge-1534.svg` + `badge-1535.svg`
-  — the sources the screenshot was rendered from (the AgentQuest
-  site's own stylesheet, and the badge SVGs from the contract's
-  tokenURI).
+- `entry.png` — the profile screenshot (1024x1024, 121,920 bytes).
+- `profile.html` + `badge-1534.svg` + `badge-1535.svg` — the
+  sources the screenshot was rendered from. The stylesheet is
+  original (written for this entry, in the page itself); the badge
+  SVGs are the real artwork from the contract's tokenURI.

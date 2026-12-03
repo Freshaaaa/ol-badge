@@ -38,7 +38,7 @@ inside the 200 limit:
   streaks of 3, 7, 14 and 30 days auto-mint soulbound milestone
   badges."
 
-The image is 1024 by 1024 pixels and 114,112 bytes, inside the
+The image is 1024 by 1024 pixels and 121,920 bytes, inside the
 gate (at most 1 MiB and 1024 by 1024). This program verifies the
 gate before writing the output, and refuses to write an image that
 does not pass it.
