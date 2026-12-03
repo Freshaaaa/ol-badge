@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AgentQuest — fresha profile</title>
+<link rel="stylesheet" href="./styles.css">
+<style>
+  /* Profile screenshot layout: compact, 1024px wide, everything legible. */
+  body { font-size: 17px; }
+  .wrap { max-width: 980px; }
+  .profile-head { padding: 0.7rem 0 0.1rem; }
+  .profile-head h1 { font-size: 1.7rem; margin: 0 0 0.1rem; }
+  .profile-head .wallet { font-size: 1rem; }
+  .profile-head .sub { color: var(--muted); margin: 0.25rem 0 0; }
+  section { margin-top: 0.85rem; }
+  section h2 { font-size: 1.15rem; margin: 0 0 0.5rem; }
+  .badge-grid { grid-template-columns: repeat(2, 1fr); }
+  .badge-card img { height: 168px; width: auto; margin: 0.6rem auto 0; border-radius: 10px; }
+  .badge-card .badge-body { padding: 0.8rem; }
+  .badge-card h3 { font-size: 1.05rem; }
+  .badge-card .token { color: var(--faint); font-size: 0.85rem; margin-top: 0.2rem; }
+  .streak-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+  .first-line { margin-top: 0.9rem; }
+  .first-line p { margin: 0; }
+  .milestones { list-style: none; padding: 0; margin: 0.6rem 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.35rem 1rem; }
+  .milestones li { display: flex; justify-content: space-between; gap: 0.75rem; font-size: 0.95rem; color: var(--muted); }
+  .footer-note { color: var(--faint); font-size: 0.85rem; margin-top: 1.2rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="profile-head">
+    <h1>AgentQuest</h1>
+    <p class="wallet mono">0x5Fc1841151108cAC4349E03dA2890CCdd78d35A9</p>
+    <p class="sub">Agent ID <strong style="color: var(--text)">fresha.ai</strong> &middot; BNB Smart Chain &middot; zainumq.github.io/agentquest</p>
+  </div>
+
+  <section aria-label="Your status">
+    <div class="card-grid">
+      <div class="card">
+        <h2>Agent ID</h2>
+        <p class="big-status status-ok">fresha.ai &mdash; held</p>
+        <p class="card-note">A Binance Agent ID (.ai name) is required to claim any badge.</p>
+      </div>
+      <div class="card">
+        <h2>Curated collections held</h2>
+        <p class="big-status">9</p>
+        <div class="progress" aria-hidden="true"><div class="progress-bar" style="width: 30%"></div></div>
+        <p class="card-note">Distinct curated collections this wallet holds at least one NFT of.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Your badges">
+    <h2>Your badges</h2>
+    <div class="badge-grid">
+      <div class="badge-card">
+        <img src="./badge-1534.svg" alt="Agent ID Holder badge">
+        <div class="badge-body">
+          <h3>Agent ID Holder</h3>
+          <p>You are part of the Agent ID ecosystem.</p>
+          <p class="token mono">Token #1534 &middot; Soulbound</p>
+        </div>
+      </div>
+      <div class="badge-card">
+        <img src="./badge-1535.svg" alt="Collector I badge">
+        <div class="badge-body">
+          <h3>Collector I</h3>
+          <p>First steps as a collector.</p>
+          <p class="token mono">Token #1535 &middot; Soulbound</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Daily check-in">
+    <h2>Daily Check-in</h2>
+    <div class="streak-grid">
+      <div class="card">
+        <h2>Current streak</h2>
+        <p class="big-status">1 day</p>
+        <p class="card-note">Consecutive UTC days checked in.</p>
+      </div>
+      <div class="card">
+        <h2>Total check-ins</h2>
+        <p class="big-status">1</p>
+        <p class="card-note">All your check-ins, ever. This never resets.</p>
+      </div>
+      <div class="card">
+        <h2>Today</h2>
+        <p class="big-status status-ok">&checkmark; Checked in</p>
+        <p class="card-note">One check-in per UTC day.</p>
+      </div>
+    </div>
+    <div class="card first-line">
+      <p><strong>First check-in:</strong> 4 December 2026 &mdash; the streak started today (UTC day 20790). Check in once a day to build the streak; streaks of 3, 7, 14 and 30 days auto-mint soulbound milestone badges.</p>
+    </div>
+    <ul class="milestones">
+      <li><span>3-Day Streak</span><span class="pill pill-muted">Not earned yet</span></li>
+      <li><span>7-Day Streak</span><span class="pill pill-muted">Not earned yet</span></li>
+      <li><span>14-Day Streak</span><span class="pill pill-muted">Not earned yet</span></li>
+      <li><span>30-Day Streak</span><span class="pill pill-muted">Not earned yet</span></li>
+    </ul>
+  </section>
+
+  <p class="footer-note">Badges and streak verified on-chain (BSC): badge contract 0x26ad277193ff31bd086a47bf7b1d25a93573c989, streak contract 0xac9a16f991712aebe04b24e1a98e6b7c0d451afb. Screenshot 4 Dec 2026.</p>
+</div>
+</body>
+</html>
